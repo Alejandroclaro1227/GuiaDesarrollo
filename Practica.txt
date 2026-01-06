@@ -1,0 +1,46 @@
+📝 Notas de Práctica - Desarrollo Backend
+==========================================
+
+🎯 Conceptos Clave:
+- RESTful API
+- Express.js / Node.js
+- Middleware (auth, logging, error handling)
+- Arquitectura en capas (routes → controllers → services)
+- Manejo de errores centralizado
+- Variables de entorno (.env)
+- JWT para autenticación
+- Validación de datos (express-validator, Joi)
+
+📚 Estructura de Proyecto:
+```
+/controllers   - Lógica de controladores
+/services      - Lógica de negocio
+/routes        - Definición de rutas
+/middlewares   - Middlewares personalizados
+/utils         - Utilidades
+/config        - Configuraciones
+```
+
+✅ Checklist Backend:
+- [ ] Middleware de autenticación
+- [ ] Middleware de logging
+- [ ] Manejo global de errores
+- [ ] Validación de inputs
+- [ ] Variables de entorno configuradas
+- [ ] Respuestas JSON consistentes
+- [ ] Documentación de endpoints
+
+🚀 Comandos Útiles:
+- npm init -yawsa
+- npm install express
+- npm install dotenv
+- npm install express-validator
+- npm install jsonwebtoken
+
+💡 Formato de Respuesta API:
+{
+  "success": true/false,
+  "data": {},
+  "error": null/string
+}
+

@@ -1,0 +1,49 @@
+{
+  "name": "practicadesarrolloback",
+  "version": "1.0.0",
+  "description": "API REST completa desarrollada con Node.js y Express, implementando arquitectura en capas, autenticación JWT, y buenas prácticas de desarrollo",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "dev:watch": "nodemon --watch src main.js",
+    "lint": "eslint src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix",
+    "format": "prettier --write \"src/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs": "node -e \"console.log('Swagger docs available at http://localhost:3000/api-docs')\""
+  },
+  "keywords": [
+    "express",
+    "api",
+    "rest",
+    "jwt",
+    "authentication",
+    "nodejs",
+    "backend",
+    "swagger",
+    "openapi"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.7.4"
+  }
+}
